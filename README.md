@@ -19,6 +19,9 @@ J'ai donc pris le temps de décrypter leur code pour comprendre l'arnaque, et j'
 
 🔒 Interface Protégée : Le code de l'application est protégé (obfusqué) pour empêcher les personnes malveillantes de le modifier pour y insérer des virus.
 
+⚠️ Note sur les Antivirus (Faux Positif) :
+Comme le code de Nebula est obfusqué (crypté) pour empêcher les personnes malveillantes de le modifier, il est possible que Windows Defender ou votre navigateur le bloque au téléchargement (alerte type "Machine Learning / !ml"). C'est un faux positif normal pour les petits outils indépendants protégés. Il vous suffit d'autoriser le fichier dans votre antivirus pour l'utiliser.
+
 📖 Tutoriel : Comment utiliser Nebula ?
 L'application a été pensée pour être la plus simple possible. Il vous suffit de lancer Nebula.exe (aucune installation requise).
 
